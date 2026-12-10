@@ -264,7 +264,9 @@ mark.d{background:var(--rose-soft);color:var(--fg);padding:0 4px;border-radius:5
 /* 앱 안에서는 카드 제목을 가운데로(2026-12-10) */
 .in-app .head{align-items:center;text-align:center}
 /* 좁은 화면(휴대폰)에서는 글의 설계도를 두 칸씩, 홀수면 마지막 칸을 넓게(2026-12-10) */
-@media screen and (max-width:600px){.bp-bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bp-seg{word-break:keep-all;overflow-wrap:break-word}.bp-seg:last-child:nth-child(odd){grid-column:1/-1}}</style>
+@media screen and (max-width:600px){.bp-bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bp-seg{word-break:keep-all;overflow-wrap:break-word}.bp-seg:last-child:nth-child(odd){grid-column:1/-1}}
+/* 설계도가 7칸 이상이면 넓은 화면·인쇄에서 네 칸씩 두 줄(2026-12-10) */
+@media (min-width:601px){.bp-bar:has(>.bp-seg:nth-child(7)){flex-wrap:wrap}.bp-bar:has(>.bp-seg:nth-child(7))>.bp-seg{flex:1 1 22%!important}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><g id="i28f2f75997">
