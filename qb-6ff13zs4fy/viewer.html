@@ -262,7 +262,9 @@ mark.d{background:var(--rose-soft);color:var(--fg);padding:0 4px;border-radius:5
 :root.in-app[data-theme="light"]{--bg:#fff;--bg-glow:#fff}:root.in-app[data-theme="light"] body{background:#fff;background-image:none}
 .appbtns button{font-size:13px;padding:9px 22px;white-space:nowrap}.appbtns #a-print,.appbtns #a-print:hover{background:#15803D;border-color:#15803D;color:#fff}.appbtns #a-print:hover{background:#116932}
 /* 앱 안에서는 카드 제목을 가운데로(2026-12-10) */
-.in-app .head{align-items:center;text-align:center}</style>
+.in-app .head{align-items:center;text-align:center}
+/* 좁은 화면(휴대폰)에서는 글의 설계도를 두 칸씩, 홀수면 마지막 칸을 넓게(2026-12-10) */
+@media screen and (max-width:600px){.bp-bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bp-seg{word-break:keep-all;overflow-wrap:break-word}.bp-seg:last-child:nth-child(odd){grid-column:1/-1}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><g id="i28f2f75997">
