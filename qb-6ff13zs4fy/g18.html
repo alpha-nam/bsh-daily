@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>18단원 · to부정사·동명사 쓰임 · 전체 해석</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+</style>
+<style>
+:root{
+  --bg:#F2F6FD; --bg-glow:#D9E6FF; --sheet:#FFFFFF; --sheet-2:#F8FAFF;
+  --fg:#131A2B; --muted:#5F6B85; --line:#E1E8F5;
+  --accent:#1F6BFF; --accent-soft:#E6EFFF; --accent-ink:#0B4FCC;
+  --amber:#F59E0B; --amber-soft:#FFF5DC;
+  --teal:#0EA5A4; --teal-soft:#DFF6F5;
+  --rose:#E5484D; --rose-soft:#FFE9EA;
+  --green:#12A150; --green-soft:#DFF7E8;
+  --violet:#7C5CFC; --violet-soft:#EEE9FF;
+  --code-bg:#E6EFFF; --code-fg:#0B4FCC;
+  --shadow:0 1px 2px rgba(20,60,160,.06),0 8px 24px rgba(20,60,160,.07);
+  --font-display:"Plus Jakarta Sans","Noto Sans KR",system-ui,sans-serif;
+  --font-body:"Noto Sans KR","Plus Jakarta Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B1222; --bg-glow:#14336E; --sheet:#131B33; --sheet-2:#19233F;
+  --fg:#EEF3FF; --muted:#9AA8C7; --line:#25325A;
+  --accent:#6FA2FF; --accent-soft:#182E5C; --accent-ink:#B8D0FF;
+  --amber:#FBBF24; --amber-soft:#3A2F14;
+  --teal:#2DD4BF; --teal-soft:#123A3A;
+  --rose:#FF7A80; --rose-soft:#3C1B22;
+  --green:#4ADE80; --green-soft:#16391F;
+  --violet:#A78BFA; --violet-soft:#2C2154;
+  --code-bg:#182E5C; --code-fg:#CFE0FF;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35);
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B1222; --bg-glow:#14336E; --sheet:#131B33; --sheet-2:#19233F;
+  --fg:#EEF3FF; --muted:#9AA8C7; --line:#25325A;
+  --accent:#6FA2FF; --accent-soft:#182E5C; --accent-ink:#B8D0FF;
+  --amber:#FBBF24; --amber-soft:#3A2F14;
+  --teal:#2DD4BF; --teal-soft:#123A3A;
+  --rose:#FF7A80; --rose-soft:#3C1B22;
+  --green:#4ADE80; --green-soft:#16391F;
+  --violet:#A78BFA; --violet-soft:#2C2154;
+  --code-bg:#182E5C; --code-fg:#CFE0FF;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35);
+  color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.7;
+  background-image:radial-gradient(900px 420px at 15% -10%,var(--bg-glow),transparent 70%),radial-gradient(700px 380px at 100% 0%,var(--accent-soft),transparent 70%);
+  background-repeat:no-repeat;
+  word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+.wrap{max-width:850px;margin-inline:auto;padding-inline:16px;padding-block:20px 32px;display:flex;flex-direction:column;gap:16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+.bar b{color:var(--fg);font-weight:700}
+.toggle{display:inline-flex;background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow)}
+.toggle button{font:inherit;font-weight:700;font-size:12.5px;border:0;background:none;color:var(--muted);padding:6px 14px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.toggle button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+.head{display:flex;flex-direction:column;gap:12px;padding:28px 24px}
+.kicker{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--accent-ink);background:var(--accent-soft);padding:5px 12px;border-radius:999px}
+h1{font-family:var(--font-display);font-size:clamp(24px,5vw,32px);line-height:1.25;margin:0;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.intro{margin:0;color:var(--muted);max-width:62ch}
+
+.chip{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:14px}
+.ico{width:24px;height:24px;display:block}
+.c-accent{background:var(--accent-soft);color:var(--accent-ink)}
+.c-amber{background:var(--amber-soft);color:var(--amber)}
+.c-teal{background:var(--teal-soft);color:var(--teal)}
+.c-rose{background:var(--rose-soft);color:var(--rose)}
+.c-green{background:var(--green-soft);color:var(--green)}
+.c-violet{background:var(--violet-soft);color:var(--violet)}
+.chip.c-accent,.chip.c-amber,.chip.c-teal,.chip.c-rose,.chip.c-green,.chip.c-violet{background:transparent;border-radius:0}
+.label{font-family:var(--font-display);font-size:13px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--fg);display:inline-block;padding:0 2px 2px;margin-left:-2px;background-image:linear-gradient(var(--accent-soft),var(--accent-soft));background-repeat:no-repeat;background-size:100% 42%;background-position:0 92%}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.mini{display:flex;gap:14px;align-items:flex-start}
+.mini > div{min-width:0}
+.mini p{margin:4px 0 0;font-weight:700;font-size:15px;line-height:1.55}
+.mini.wide{width:100%}
+
+h2{font-family:var(--font-display);font-size:18px;margin:0 0 14px;font-weight:800;display:flex;gap:10px;align-items:center}
+code{font-family:var(--font-display);font-weight:700;font-size:.92em;background:var(--code-bg);color:var(--code-fg);padding:1px 7px;border-radius:6px}
+
+.sent{display:flex;flex-direction:column;gap:14px}
+.sent-top{display:flex;gap:14px;align-items:flex-start}
+.no{flex:none;min-width:28px;height:28px;padding:0 4px;border-radius:999px;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:12.5px;margin-top:2px;color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.15);box-shadow:0 2px 5px rgba(15,40,120,.28),inset 0 1px 1px rgba(255,255,255,.5),inset 0 -2px 3px rgba(0,0,0,.12)}
+.no.c-accent{background:linear-gradient(155deg,color-mix(in srgb,var(--accent) 65%,white) 0%,var(--accent) 55%,color-mix(in srgb,var(--accent) 78%,black) 100%)}
+.no.c-amber{background:linear-gradient(155deg,color-mix(in srgb,var(--amber) 65%,white) 0%,var(--amber) 55%,color-mix(in srgb,var(--amber) 78%,black) 100%)}
+.no.c-teal{background:linear-gradient(155deg,color-mix(in srgb,var(--teal) 65%,white) 0%,var(--teal) 55%,color-mix(in srgb,var(--teal) 78%,black) 100%)}
+.choice-mark{display:inline-block;font-weight:800;color:var(--accent-ink);margin-right:2px}
+.en{font-family:var(--font-display);font-weight:500;font-size:16px;line-height:1.6;margin:0;min-width:0}
+.tr{margin:0;padding:12px 14px;background:var(--sheet-2);border:1px solid var(--line);border-radius:12px;font-weight:500}
+.given-en{font-weight:700;font-style:italic;margin:0 0 10px;font-size:16px;color:var(--fg)}
+.fields{display:grid;gap:10px}
+.field{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.field .chip{width:28px;height:28px;border-radius:8px;font-size:12px}
+.field ul{margin:0;padding-left:1.1em}
+.field p{margin:0}
+.field .label{display:inline-block;margin-bottom:2px}
+.field > div{min-width:0}
+.card.given{border-color:var(--amber)}
+
+.flow{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.pill{font-family:var(--font-display);font-weight:800;font-size:12px;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.step p{margin:0;min-width:0}
+.flow-connector{display:flex;flex-direction:column;align-items:center;gap:2px;padding:2px 0}
+.flow-connector .arrow{color:var(--muted);font-size:14px;line-height:1}
+.flow-connector .lbl{font-size:11px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);padding:2px 10px;border-radius:999px}
+
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-block:12px}
+.vs > div{border-radius:16px;padding:16px}
+.vs .a{background:var(--amber-soft)} .vs .b{background:var(--teal-soft)}
+.vs .label{color:inherit;margin-bottom:6px;display:inline-block}
+.vs .a .label{color:var(--amber)} .vs .b .label{color:var(--teal)}
+.vs p{margin:0;font-weight:500}
+.closing{margin:0;font-weight:800;color:var(--accent-ink)}
+.sub{margin:0 0 4px;color:var(--muted)}
+
+.ans{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--sheet-2)}
+.opt.ok{background:var(--green-soft);border-color:transparent}
+.opt strong{display:block;font-weight:700}
+.opt span{color:var(--muted)}
+.opt.ok span{color:var(--fg)}
+
+.vocab{display:flex;flex-wrap:wrap;gap:10px}
+.word{padding:10px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line);min-width:0}
+.word b{font-family:var(--font-display);font-weight:800}
+.word i{font-style:normal;font-size:11px;color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:1px 6px;margin-left:6px;font-weight:700}
+.word div{color:var(--muted);font-size:13px}
+
+.sketch-title{font-weight:700;color:var(--fg);margin:0 0 10px;font-size:15px}
+.sketch-svg{display:flex;justify-content:center;margin:4px 0}
+.sketch-svg svg{width:100%;max-width:100%;height:auto;display:block}
+.sketch-caption{margin:10px 0 0;color:var(--muted);font-size:12.5px;text-align:center}
+
+.trace-list{display:grid;gap:10px}
+.trace-item{display:grid;gap:4px;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.trace-item .src{font-size:11px;color:var(--muted)}
+.trace-item p{margin:0}
+mark.a{background:var(--accent-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+mark.b{background:var(--amber-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+mark.c{background:var(--teal-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+mark.d{background:var(--rose-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+
+.blank-marker{text-align:center;font-size:12.5px;font-weight:700;color:var(--muted);padding:4px 0}
+.blank-marker.target{color:var(--rose);border:2px dashed var(--rose);background:var(--rose-soft);border-radius:12px;padding:8px;margin:2px 0}
+
+.tip-list{display:grid;gap:10px}
+.tip-list .chip{width:28px;height:28px;border-radius:8px;font-size:12px}
+
+.vgroup{display:grid;gap:10px;margin-bottom:14px}
+.vgroup:last-child{margin-bottom:0}
+.vgroup-title{justify-self:start;width:fit-content;font-family:var(--font-display);font-size:13px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--fg);display:inline-block;padding:0 2px 2px;margin-left:-2px;background-image:linear-gradient(var(--accent-soft),var(--accent-soft));background-repeat:no-repeat;background-size:100% 42%;background-position:0 92%}
+.vitem{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.vitem p.stem{margin:0;font-weight:600;font-style:italic}
+.vitem p.note{margin:4px 0 0;color:var(--muted);font-size:12.5px}
+
+.bp-type{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.bp-pill{font-family:var(--font-display);font-weight:800;font-size:15px;padding:7px 16px;border-radius:999px;background:var(--accent);color:var(--sheet)}
+.bp-tip{margin:0;flex:1 1 260px;color:var(--muted);min-width:0}
+.bp-sigs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.bp-sig-title{font-size:12px;font-weight:800;color:var(--muted);margin-right:2px}
+.bp-sig{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--sheet-2);border:1px solid var(--line)}
+.bp-sig b{font-family:var(--font-display);margin-right:5px;color:var(--accent-ink)}
+.bp-bar{display:flex;gap:8px;margin-top:16px;align-items:stretch}
+.bp-seg{border-radius:16px;padding:12px 14px;border:1.5px solid;min-width:0}
+.bp-seg.seg0{background:var(--accent-soft);border-color:var(--accent)}
+.bp-seg.seg1{background:var(--amber-soft);border-color:var(--amber)}
+.bp-seg.seg2{background:var(--teal-soft);border-color:var(--teal)}
+.bp-seg-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.bp-seg-top b{font-family:var(--font-display);font-size:16px;font-weight:800}
+.bp-seg .rng{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.bp-role{font-weight:700;font-size:13px;margin-top:2px}
+.bp-nums{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.bp-seg p{margin:0;font-size:12.5px;color:var(--fg);line-height:1.5}
+.bp-no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-family:var(--font-display);font-weight:800;font-size:12.5px;background:var(--sheet);border:1.5px solid var(--line);color:var(--fg);font-style:normal;position:relative}
+.bp-no.key{background:var(--accent);border-color:var(--accent);color:var(--sheet)}
+.bp-no.warn{border-color:var(--rose);color:var(--fg);background:var(--rose-soft)}
+.bp-no.key.warn{background:var(--accent);color:var(--sheet);box-shadow:0 0 0 2.5px var(--rose)}
+.bp-nums .bp-no.key::after{content:"★";position:absolute;top:-9px;right:-7px;font-size:12px;color:var(--amber)}
+.bp-nums .bp-no.warn::before{content:"!";position:absolute;bottom:-7px;right:-6px;width:14px;height:14px;border-radius:50%;background:var(--rose);color:var(--sheet);font-size:10px;line-height:14px;text-align:center}
+.bp-legend{display:flex;gap:16px;margin-top:10px;font-size:12px;color:var(--muted)}
+.bp-legend span{display:inline-flex;gap:6px;align-items:center}
+.bp-legend .bp-no{width:20px;height:20px;font-size:11px}
+.stags{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-4px 0 0 42px}
+.stag{font-family:var(--font-display);font-weight:800;font-size:12px;padding:3px 11px;border-radius:999px}
+.stag.key{background:var(--accent);color:var(--sheet)}
+.stag.warn{background:var(--rose-soft);color:var(--fg);border:1.5px solid var(--rose)}
+.stag-note{font-size:12.5px;color:var(--muted)}
+.anstop{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 20px;border:2px solid var(--accent);background:var(--accent-soft)}
+.ans-badge{font-family:var(--font-display);font-weight:800;font-size:13px;letter-spacing:.06em;background:var(--accent);color:#fff;padding:4px 14px;border-radius:999px}
+.ans-mark{font-family:var(--font-display);font-weight:800;font-size:30px;line-height:1;color:var(--accent-ink)}
+.ans-text{margin:0;flex:1 1 220px;font-weight:700;font-size:16px;color:var(--fg)}
+.print-btn{font:inherit;font-weight:700;font-size:12.5px;border:1px solid var(--line);background:var(--sheet);color:var(--accent-ink);padding:6px 14px;border-radius:999px;cursor:pointer;box-shadow:var(--shadow)}
+.print-btn:hover{background:var(--accent-soft)}
+</style>
+<style>
+@media print{
+  :root{
+    --bg:#FFFFFF;--bg-glow:#FFFFFF;--sheet:#FFFFFF;--sheet-2:#F6F7FA;
+    --fg:#131A2B;--muted:#5F6B85;--line:#D9DEE8;
+    --accent:#1F6BFF;--accent-soft:#E6EFFF;--accent-ink:#0B4FCC;
+    --amber:#B45309;--amber-soft:#FFF5DC;
+    --teal:#0B7A79;--teal-soft:#DFF6F5;
+    --rose:#C3272C;--rose-soft:#FFE9EA;
+    --green:#0F7A3D;--green-soft:#DFF7E8;
+    --violet:#5B3FD6;--violet-soft:#EEE9FF;
+    --code-bg:#E6EFFF;--code-fg:#0B4FCC;
+    --shadow:none;color-scheme:light}
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;color-adjust:exact!important}
+  body{background:#fff!important;background-image:none!important}
+  .bar{display:none!important}
+  .wrap{max-width:100%;padding:0;gap:8px}
+  .card{box-shadow:none!important;padding:16px}
+  .card,.step,.field,.opt,.vitem,.trace-item,.word,.given-en,.blank-marker,.bp-seg,.bp-item{break-inside:avoid}
+  .card:has(.sent),.card.bp{break-inside:auto}
+  .sent-top{break-inside:avoid;break-after:avoid}
+  h1,h2{break-after:avoid}
+  .sketch-svg svg{max-height:92vh}
+}
+@page{size:A4;margin:8mm 8mm}
+</style>
+<style>
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:10px 16px;margin:0 -16px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.tabs:has(.tabbrk){position:static;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;margin:0;padding:6px 0}
+.tabs button{font:inherit;font-weight:800;font-size:14px;border:1px solid var(--line);background:var(--sheet);color:var(--muted);padding:9px 16px;border-radius:999px;cursor:pointer;box-shadow:var(--shadow);display:inline-flex;gap:6px;align-items:center}
+.tabs button small{font-weight:700;font-size:12px;opacity:.85}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabbrk{flex-basis:100%;height:0}
+.tabpanel{display:none;flex-direction:column;gap:16px}
+.tabpanel.on{display:flex}
+@media print{
+  .tabs,.bar{display:none!important}
+  .tabpanel{display:flex!important;break-before:page}
+  #p-q1,#p-q18,#p-ans{break-before:auto}
+}
+
+.sent + .sent{border-top:1px dashed var(--line);padding-top:18px;margin-top:18px}
+.sent + .go{margin-top:12px}
+.go + .sent{border-top:1px dashed var(--line);padding-top:18px;margin-top:18px}
+.card > .sent:first-of-type{margin-top:2px}
+.en u,.tr-ko u{text-decoration:none;background-image:linear-gradient(var(--fg),var(--fg));background-repeat:no-repeat;background-size:100% 1.5px;background-position:0 100%;padding-bottom:1px}
+.en b,.tr-ko b{font-weight:800;color:var(--accent)}
+mark{background:var(--amber-soft);color:inherit;border-radius:5px;padding:0 3px;box-shadow:inset 0 -2px 0 var(--amber)}
+.tr-ko{margin:0;font-weight:500;font-size:15px;line-height:1.7}
+.verbs{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center}
+.verbs .vl{font-family:var(--font-display);font-weight:800;font-size:12px;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:3px 10px}
+.verbs code{font-size:13px}
+.verbs .cnt{font-weight:800;font-size:13px;color:var(--accent-ink);margin-right:2px}
+.verbs .none{color:var(--muted);font-size:13px}
+.why p{font-size:14px}
+.why .en-w{font-family:var(--font-display);font-weight:700}
+.src{font-family:var(--font-display);font-weight:700;font-size:12px;color:var(--muted);background:var(--sheet-2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.ansp{font-family:var(--font-display);font-weight:800;font-size:13px;color:#fff;background:var(--accent);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.ansp s{opacity:.75;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-6px 0 0 42px}
+.go{display:flex;justify-content:space-between;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:14px;color:var(--accent-ink);background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:11px 16px;box-shadow:var(--shadow)}
+.go::after{content:"›";font-size:18px;line-height:1}
+.go:hover{background:var(--accent-soft)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--muted);margin:2px 0 0}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend .k-u{font-family:var(--font-display);font-weight:700;color:var(--fg);background-image:linear-gradient(var(--fg),var(--fg));background-repeat:no-repeat;background-size:100% 1.5px;background-position:0 100%}
+.legend .k-b{font-family:var(--font-display);font-weight:800;color:var(--accent)}
+.rate{font-family:var(--font-display);font-weight:800;font-size:14px;color:var(--rose);background:var(--rose-soft);border-radius:999px;padding:4px 12px}
+.note-card{font-size:12.5px;color:var(--muted);text-align:center;margin:4px 0 0;line-height:1.6}
+.no.c-ex{background:linear-gradient(155deg,#8A96B3 0%,#5F6B85 60%,#47526B 100%)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="bar">
+    <div class="toggle" role="group" aria-label="테마">
+      <button type="button" id="t-light" aria-pressed="true">Light</button>
+      <button type="button" id="t-dark" aria-pressed="false">Dark</button>
+    </div>
+    <button type="button" id="t-print" class="print-btn">인쇄 / PDF</button>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="쪽 고르기"><button type="button" role="tab" data-t="p121" aria-selected="false">219·220쪽<small>개념</small></button><button type="button" role="tab" data-t="p122" aria-selected="false">221·222쪽<small>판별</small></button><button type="button" role="tab" data-t="p124" aria-selected="false">225·226쪽<small>시험 문장</small></button><button type="button" role="tab" data-t="p125" aria-selected="false">227·228쪽<small>적용</small></button><button type="button" role="tab" data-t="p126" aria-selected="false">229·230쪽<small>수능 어법</small></button></nav>
+<div class="tabpanel" id="p-p121" role="tabpanel">
+<section class="card head">
+  <span class="kicker">18단원 · to부정사·동명사 쓰임</span>
+  <h1>219·220쪽 · to부정사·동명사 쓰임</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.05051C16.6353 7.40223 17.5207 7 18.5 7H26.5C27.2428 7 27.8892 7.40449 28.234 8.00326C28.3036 8.12402 28.3296 8.26363 28.3296 8.40297V10.6972L29 25.5C29 26.8807 27.8807 28 26.5 28H5.5C4.11929 28 3 26.8807 3 25.5L3.67038 10.6972V8.40298C3.67038 8.26363 3.69643 8.12402 3.76597 8.00327C4.11082 7.40451 4.75724 7 5.5 7H13.5C14.4793 7 15.3647 7.40223 16 8.05051Z" fill="#B4ACBC"/>
+<path d="M17.7324 30H28.4989C29.3295 30 30 29.3221 30 28.4948V27.4414C30 26.614 29.3295 25 28.4989 25H3.50107C2.67048 25 2 26.614 2 27.4414V28.5047C2 29.3321 2.67048 30 3.50107 30H14.2676C14.6134 30.5978 15.2597 31 16 31C16.7403 31 17.3866 30.5978 17.7324 30Z" fill="#0074BA"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.50107 10H14V11H18V10H28.4989C29.3295 10 30 10.6679 30 11.4953V27.4948C30 28.3221 29.3295 29 28.4989 29H17.7324C17.3866 29.5978 16.7403 30 16 30C15.2597 30 14.6134 29.5978 14.2676 29H3.50107C2.67048 29 2 28.3321 2 27.5047V11.4953C2 10.6679 2.67048 10 3.50107 10ZM17.5 27.5C17.5 28.3284 16.8284 29 16 29C15.1716 29 14.5 28.3284 14.5 27.5C14.5 26.6716 15.1716 26 16 26C16.8284 26 17.5 26.6716 17.5 27.5Z" fill="#00A6ED"/>
+<path d="M13 8H5.80278C5.30125 8 4.8329 8.25065 4.5547 8.66795L3 11V25.5C3 26.3284 3.67157 27 4.5 27H27.5C28.3284 27 29 26.3284 29 25.5V11L27.4453 8.66795C27.1671 8.25065 26.6988 8 26.1972 8H19V11H13V8Z" fill="#B4ACBC"/>
+<path d="M5.5 8H13.5C14.8807 8 16 9.11929 16 10.5V27L15.5528 26.1056C15.214 25.428 14.5215 25 13.7639 25H5.5C4.94772 25 4.5 24.5523 4.5 24V9C4.5 8.44772 4.94772 8 5.5 8Z" fill="#F3EEF8"/>
+<path d="M18.5 8H26.5C27.0523 8 27.5 8.44772 27.5 9V24C27.5 24.5523 27.0523 25 26.5 25H18.2361C17.516 25 16.8546 25.3867 16.5 26.007V8.99976C16.9561 8.39267 17.6822 8 18.5 8Z" fill="#F3EEF8"/>
+</svg>
+</span>문장 1개</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">I look forward to hearing from you.</p></div>
+  <div class="meta"><span class="src">2026 완성영어 25053-0232</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">연락을 기다리겠습니다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=25053-0232">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+<div class="tabpanel" id="p-p122" role="tabpanel">
+<section class="card head">
+  <span class="kicker">18단원 · to부정사·동명사 쓰임</span>
+  <h1>221·222쪽 · 판별과 주의</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.05051C16.6353 7.40223 17.5207 7 18.5 7H26.5C27.2428 7 27.8892 7.40449 28.234 8.00326C28.3036 8.12402 28.3296 8.26363 28.3296 8.40297V10.6972L29 25.5C29 26.8807 27.8807 28 26.5 28H5.5C4.11929 28 3 26.8807 3 25.5L3.67038 10.6972V8.40298C3.67038 8.26363 3.69643 8.12402 3.76597 8.00327C4.11082 7.40451 4.75724 7 5.5 7H13.5C14.4793 7 15.3647 7.40223 16 8.05051Z" fill="#B4ACBC"/>
+<path d="M17.7324 30H28.4989C29.3295 30 30 29.3221 30 28.4948V27.4414C30 26.614 29.3295 25 28.4989 25H3.50107C2.67048 25 2 26.614 2 27.4414V28.5047C2 29.3321 2.67048 30 3.50107 30H14.2676C14.6134 30.5978 15.2597 31 16 31C16.7403 31 17.3866 30.5978 17.7324 30Z" fill="#0074BA"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.50107 10H14V11H18V10H28.4989C29.3295 10 30 10.6679 30 11.4953V27.4948C30 28.3221 29.3295 29 28.4989 29H17.7324C17.3866 29.5978 16.7403 30 16 30C15.2597 30 14.6134 29.5978 14.2676 29H3.50107C2.67048 29 2 28.3321 2 27.5047V11.4953C2 10.6679 2.67048 10 3.50107 10ZM17.5 27.5C17.5 28.3284 16.8284 29 16 29C15.1716 29 14.5 28.3284 14.5 27.5C14.5 26.6716 15.1716 26 16 26C16.8284 26 17.5 26.6716 17.5 27.5Z" fill="#00A6ED"/>
+<path d="M13 8H5.80278C5.30125 8 4.8329 8.25065 4.5547 8.66795L3 11V25.5C3 26.3284 3.67157 27 4.5 27H27.5C28.3284 27 29 26.3284 29 25.5V11L27.4453 8.66795C27.1671 8.25065 26.6988 8 26.1972 8H19V11H13V8Z" fill="#B4ACBC"/>
+<path d="M5.5 8H13.5C14.8807 8 16 9.11929 16 10.5V27L15.5528 26.1056C15.214 25.428 14.5215 25 13.7639 25H5.5C4.94772 25 4.5 24.5523 4.5 24V9C4.5 8.44772 4.94772 8 5.5 8Z" fill="#F3EEF8"/>
+<path d="M18.5 8H26.5C27.0523 8 27.5 8.44772 27.5 9V24C27.5 24.5523 27.0523 25 26.5 25H18.2361C17.516 25 16.8546 25.3867 16.5 26.007V8.99976C16.9561 8.39267 17.6822 8 18.5 8Z" fill="#F3EEF8"/>
+</svg>
+</span>문장 4개</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">“Monumental” is a word that comes very close to expressing the basic characteristic of Egyptian art.</p></div>
+  <div class="meta"><span class="src">2018.11 29번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">‘기념비적’은 이집트 미술의 기본적인 특징을 나타내는 데 매우 가까이 다가가는 말이다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2018.11-29">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">2</span><p class="en">In many cases the donation is so small ─ $10 or less ─ that if they stopped to think, they would realize that the cost of processing the donation is likely to exceed any benefit it brings to the charity.</p></div>
+  <div class="meta"><span class="src">2017.11 28번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">많은 경우 기부금은 10달러 이하로 너무 적어서, 그들이 멈춰 서서 생각해 본다면, 기부금을 처리하는 비용이 그 기부금이 자선단체에 가져다주는 어떤 이익도 초과할 가능성이 있음을 깨달을 것이다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2017.11-28">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">3</span><p class="en">But we are not nearly smart enough as individuals to solve the adaptive problems that confronted modern humans as they spread across the globe.</p></div>
+  <div class="meta"><span class="src">2025.11 29번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그러나 개인으로서의 우리는 현생 인류가 지구 전역으로 퍼져 나가면서 직면했던 적응 문제를 해결할 만큼 결코 충분히 똑똑하지는 않다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2025.11-29">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">4</span><p class="en">The connection between clothing and social status was so pronounced that laws were enacted to limit the wearing of certain luxury items.</p></div>
+  <div class="meta"><span class="src">2026.06 29번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">옷과 사회적 지위 사이의 연결은 너무나 뚜렷해서 특정 사치품의 착용을 제한하기 위한 법이 제정되었다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2026.06-29">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+<div class="tabpanel" id="p-p124" role="tabpanel">
+<section class="card head">
+  <span class="kicker">18단원 · to부정사·동명사 쓰임</span>
+  <h1>225·226쪽 · 시험 문장으로 보기</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.05051C16.6353 7.40223 17.5207 7 18.5 7H26.5C27.2428 7 27.8892 7.40449 28.234 8.00326C28.3036 8.12402 28.3296 8.26363 28.3296 8.40297V10.6972L29 25.5C29 26.8807 27.8807 28 26.5 28H5.5C4.11929 28 3 26.8807 3 25.5L3.67038 10.6972V8.40298C3.67038 8.26363 3.69643 8.12402 3.76597 8.00327C4.11082 7.40451 4.75724 7 5.5 7H13.5C14.4793 7 15.3647 7.40223 16 8.05051Z" fill="#B4ACBC"/>
+<path d="M17.7324 30H28.4989C29.3295 30 30 29.3221 30 28.4948V27.4414C30 26.614 29.3295 25 28.4989 25H3.50107C2.67048 25 2 26.614 2 27.4414V28.5047C2 29.3321 2.67048 30 3.50107 30H14.2676C14.6134 30.5978 15.2597 31 16 31C16.7403 31 17.3866 30.5978 17.7324 30Z" fill="#0074BA"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.50107 10H14V11H18V10H28.4989C29.3295 10 30 10.6679 30 11.4953V27.4948C30 28.3221 29.3295 29 28.4989 29H17.7324C17.3866 29.5978 16.7403 30 16 30C15.2597 30 14.6134 29.5978 14.2676 29H3.50107C2.67048 29 2 28.3321 2 27.5047V11.4953C2 10.6679 2.67048 10 3.50107 10ZM17.5 27.5C17.5 28.3284 16.8284 29 16 29C15.1716 29 14.5 28.3284 14.5 27.5C14.5 26.6716 15.1716 26 16 26C16.8284 26 17.5 26.6716 17.5 27.5Z" fill="#00A6ED"/>
+<path d="M13 8H5.80278C5.30125 8 4.8329 8.25065 4.5547 8.66795L3 11V25.5C3 26.3284 3.67157 27 4.5 27H27.5C28.3284 27 29 26.3284 29 25.5V11L27.4453 8.66795C27.1671 8.25065 26.6988 8 26.1972 8H19V11H13V8Z" fill="#B4ACBC"/>
+<path d="M5.5 8H13.5C14.8807 8 16 9.11929 16 10.5V27L15.5528 26.1056C15.214 25.428 14.5215 25 13.7639 25H5.5C4.94772 25 4.5 24.5523 4.5 24V9C4.5 8.44772 4.94772 8 5.5 8Z" fill="#F3EEF8"/>
+<path d="M18.5 8H26.5C27.0523 8 27.5 8.44772 27.5 9V24C27.5 24.5523 27.0523 25 26.5 25H18.2361C17.516 25 16.8546 25.3867 16.5 26.007V8.99976C16.9561 8.39267 17.6822 8 18.5 8Z" fill="#F3EEF8"/>
+</svg>
+</span>문장 8개</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">While in college, Wright worked with an architect in order to pay his tuition.</p></div>
+  <div class="meta"><span class="src">2017.04 25번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">대학에 다니는 동안 Wright는 수업료를 내기 위해 한 건축가와 함께 일했다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2017.04-25">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">2</span><p class="en">In the late 1970s Griffin argued that animals might possess the ability to think and reason.</p></div>
+  <div class="meta"><span class="src">2021.04 26번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">1970년대 후반에 Griffin은 동물이 생각하고 추론하는 능력을 지니고 있을 수 있다고 주장했다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2021.04-26">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">3</span><p class="en">Fortunately, I was tall enough to see over their heads.</p></div>
+  <div class="meta"><span class="src">2021.03 19번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">다행히, 나는 그들의 머리 너머로 볼 수 있을 만큼 키가 컸다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2021.03-19">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">4</span><p class="en">The key to comprehending the passion of birding is to realize that bird-watching is really a hunt.</p></div>
+  <div class="meta"><span class="src">2020.04 36번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">탐조의 열정을 이해하는 열쇠는 탐조가 사실상 사냥이라는 것을 깨닫는 것이다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2020.04-36">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">5</span><p class="en">I look forward to hearing from you soon.</p></div>
+  <div class="meta"><span class="src">2017.11 18번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">곧 답을 듣기를 기대합니다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2017.11-18">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">6</span><p class="en">Still, relatively few people have stopped to ask people what they think courage is.</p></div>
+  <div class="meta"><span class="src">2018.10 34번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그런데도 사람들에게 용기가 무엇이라고 생각하는지 물어보려고 멈춰 선 사람은 비교적 드물다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2018.10-34">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">7</span><p class="en">“Try adding a little more baking powder,” he suggested.</p></div>
+  <div class="meta"><span class="src">2026.11 19번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">“베이킹파우더를 조금 더 넣어 보렴.” 그가 제안했다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2026.11-19">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">8</span><p class="en">Joshua had spent ten weeks crafting a presentation for an upcoming meeting.</p></div>
+  <div class="meta"><span class="src">2024.07 19번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">Joshua는 다가오는 회의를 위한 발표 자료를 만드는 데 10주를 보냈다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2024.07-19">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+<div class="tabpanel" id="p-p125" role="tabpanel">
+<section class="card head">
+  <span class="kicker">18단원 · to부정사·동명사 쓰임</span>
+  <h1>227·228쪽 · 시험 문장에 적용</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.05051C16.6353 7.40223 17.5207 7 18.5 7H26.5C27.2428 7 27.8892 7.40449 28.234 8.00326C28.3036 8.12402 28.3296 8.26363 28.3296 8.40297V10.6972L29 25.5C29 26.8807 27.8807 28 26.5 28H5.5C4.11929 28 3 26.8807 3 25.5L3.67038 10.6972V8.40298C3.67038 8.26363 3.69643 8.12402 3.76597 8.00327C4.11082 7.40451 4.75724 7 5.5 7H13.5C14.4793 7 15.3647 7.40223 16 8.05051Z" fill="#B4ACBC"/>
+<path d="M17.7324 30H28.4989C29.3295 30 30 29.3221 30 28.4948V27.4414C30 26.614 29.3295 25 28.4989 25H3.50107C2.67048 25 2 26.614 2 27.4414V28.5047C2 29.3321 2.67048 30 3.50107 30H14.2676C14.6134 30.5978 15.2597 31 16 31C16.7403 31 17.3866 30.5978 17.7324 30Z" fill="#0074BA"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.50107 10H14V11H18V10H28.4989C29.3295 10 30 10.6679 30 11.4953V27.4948C30 28.3221 29.3295 29 28.4989 29H17.7324C17.3866 29.5978 16.7403 30 16 30C15.2597 30 14.6134 29.5978 14.2676 29H3.50107C2.67048 29 2 28.3321 2 27.5047V11.4953C2 10.6679 2.67048 10 3.50107 10ZM17.5 27.5C17.5 28.3284 16.8284 29 16 29C15.1716 29 14.5 28.3284 14.5 27.5C14.5 26.6716 15.1716 26 16 26C16.8284 26 17.5 26.6716 17.5 27.5Z" fill="#00A6ED"/>
+<path d="M13 8H5.80278C5.30125 8 4.8329 8.25065 4.5547 8.66795L3 11V25.5C3 26.3284 3.67157 27 4.5 27H27.5C28.3284 27 29 26.3284 29 25.5V11L27.4453 8.66795C27.1671 8.25065 26.6988 8 26.1972 8H19V11H13V8Z" fill="#B4ACBC"/>
+<path d="M5.5 8H13.5C14.8807 8 16 9.11929 16 10.5V27L15.5528 26.1056C15.214 25.428 14.5215 25 13.7639 25H5.5C4.94772 25 4.5 24.5523 4.5 24V9C4.5 8.44772 4.94772 8 5.5 8Z" fill="#F3EEF8"/>
+<path d="M18.5 8H26.5C27.0523 8 27.5 8.44772 27.5 9V24C27.5 24.5523 27.0523 25 26.5 25H18.2361C17.516 25 16.8546 25.3867 16.5 26.007V8.99976C16.9561 8.39267 17.6822 8 18.5 8Z" fill="#F3EEF8"/>
+</svg>
+</span>문장 8개</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">The key to building confidence is quite the opposite.</p></div>
+  <div class="meta"><span class="src">2023.09 20번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">자신감을 쌓는 핵심은 꽤 정반대이다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2023.09-20">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">2</span><p class="en">The hunters, in some sense, become animals in order to make inferences about how their prey might behave.</p></div>
+  <div class="meta"><span class="src">2022.10 24번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">사냥꾼들은 어떤 의미에서 자신들의 먹잇감이 어떻게 행동할지 추론하기 위해 동물이 된다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2022.10-24">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">3</span><p class="en">Nicholas Carr, in his 2010 book, grieved his lost ability to stay on one path.</p></div>
+  <div class="meta"><span class="src">2024.10 21번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">니컬러스 카는 2010년에 낸 책에서 한 길에 머무는 자신의 잃어버린 능력을 애석해했다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2024.10-21">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">4</span><p class="en">He carefully pressed one seed into the soil, making sure it was just deep enough to sprout.</p></div>
+  <div class="meta"><span class="src">2025.05 43번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그는 씨앗 하나를 흙 속에 조심스럽게 눌러 넣어, 싹이 트기에 딱 알맞을 만큼만 깊게 했다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2025.05-43">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">5</span><p class="en">We can often tell what type of person we are viewing by looking at his or her hands.</p></div>
+  <div class="meta"><span class="src">2018.04 32번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">우리는 사람의 손을 봄으로써 우리가 보고 있는 사람이 어떤 유형의 사람인지 흔히 알아볼 수 있다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2018.04-32">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">6</span><p class="en">We are confident that you will love the new changes, and we are looking forward to seeing you soon.</p></div>
+  <div class="meta"><span class="src">2023.06 18번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">저희는 여러분이 새로운 변화를 마음에 들어 하실 것이라고 확신하며, 곧 뵙기를 기대하고 있습니다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2023.06-18">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">7</span><p class="en">Engineers have spent a lot of time attempting to resolve this apparent paradox.</p></div>
+  <div class="meta"><span class="src">2022.07 41번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">엔지니어들은 이 외견상의 역설을 해결하려 애쓰는 데 많은 시간을 들여 왔다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2022.07-41">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">8</span><p class="en">But then, without warning, his mind went completely blank.</p></div>
+  <div class="meta"><span class="src">2025.03 19번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그러나 그때, 아무 예고 없이, 그의 머릿속이 완전히 하얘졌다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2025.03-19">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+<div class="tabpanel" id="p-p126" role="tabpanel">
+<section class="card head">
+  <span class="kicker">18단원 · to부정사·동명사 쓰임</span>
+  <h1>229·230쪽 · 이 포인트가 선지로 나온 수능 어법 문항</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-teal"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M29 13C29 18.5228 24.5228 23 19 23C13.4772 23 9 18.5228 9 13C9 7.47715 13.4772 3 19 3C24.5228 3 29 7.47715 29 13Z" fill="#00A6ED"/>
+<path d="M24.3481 7.73205C24.9004 8.68864 24.7665 9.79989 24.049 10.2141C23.3316 10.6283 22.3023 10.1886 21.75 9.23205C21.1977 8.27547 21.3316 7.16421 22.049 6.75C22.7665 6.33579 23.7958 6.77547 24.3481 7.73205Z" fill="white"/>
+<path d="M30 13C30 19.0751 25.0752 24 19 24C16.7048 24 14.5738 23.2971 12.8106 22.0947C13.0854 23.3086 12.7502 24.6327 11.8051 25.5779L8.62309 28.7599C7.15862 30.2243 4.78425 30.2243 3.31979 28.7599C1.85532 27.2954 1.85532 24.921 3.31979 23.4566L6.50177 20.2746C7.43928 19.3371 8.7497 18.9997 9.95558 19.2626C8.72259 17.4852 8.00003 15.327 8.00003 13C8.00003 6.92487 12.9249 2 19 2C25.0752 2 30 6.92487 30 13ZM28 13C28 8.02944 23.9706 4 19 4C14.0295 4 10 8.02944 10 13C10 17.9706 14.0295 22 19 22C23.9706 22 28 17.9706 28 13Z" fill="#533566"/>
+</svg>
+</span>수능 어법 지문 전체 해석 · 2026.09 29번</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">Leaders come in all shapes and sizes, but successful leaders tend to have one thing in common: the ability to share someone else’s feelings, known as empathy.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">리더는 온갖 모습과 크기로 나타나지만, 성공적인 리더는 한 가지 공통점을 갖는 경향이 있는데, 공감이라고 알려진 타인의 감정을 공유하는 능력이다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-amber">2</span><p class="en">While empathy forms in everyone to some degree, effective leaders know how to develop this emotional guidance system ① to connect with others’ feelings and perspectives.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">공감은 누구에게나 어느 정도는 형성되지만, 효과적인 리더는 타인의 감정과 관점에 연결되도록 이 감정적 안내 체계를 발전시키는 방법을 안다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-teal">3</span><p class="en">However, empathy in leaders is more than ② simply being kind to employees, clients, and customers.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그러나 리더의 공감은 단지 직원, 고객, 소비자에게 친절한 것 이상이다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-accent">4</span><p class="en">Empathetic people seem more approachable, focusing on the words of others.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">공감하는 사람들은 다른 사람의 말에 집중하면서 더 다가가기 쉬워 보인다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-amber">5</span><p class="en">Listening to the needs of employees ③ enable leaders to clearly identify what makes them feel heard.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">직원들의 요구에 귀 기울이는 것은 리더가 무엇이 그들로 하여금 경청받는다고 느끼게 하는지 분명히 파악할 수 있게 해 준다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-teal">6</span><p class="en">Utilized in this way, empathy can be considered a crucial part of ④ maintaining employee satisfaction.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">이런 방식으로 활용되면, 공감은 직원 만족을 유지하는 데 결정적인 부분으로 여겨질 수 있다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-accent">7</span><p class="en">Leaders who are unable to surround themselves with competent employees will not be successful.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">유능한 직원들로 자신을 둘러쌀 수 없는 리더는 성공하지 못할 것이다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-amber">8</span><p class="en">Indeed, a leader’s failure to empathize with talented workers is one of the main situations ⑤ that could lead them to leave an organization.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">실제로 리더가 재능 있는 직원에게 공감하지 못하는 것은 그들이 조직을 떠나게 만들 수 있는 주요 상황 중 하나이다.</p></div></div></div>
+</div><div class="sent">
+  <div class="sent-top"><span class="no c-teal">9</span><p class="en">In this case, the organization must spend precious time and money to find suitable replacements for them.</p></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">이 경우 조직은 그들을 대신할 적합한 인력을 찾는 데 소중한 시간과 돈을 써야 한다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2026.09-29">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+</main>
+<script>
+(function(){
+  var root=document.documentElement, L=document.getElementById('t-light'), D=document.getElementById('t-dark'), P=document.getElementById('t-print');
+  function theme(t){root.setAttribute('data-theme',t);L.setAttribute('aria-pressed',t==='light');D.setAttribute('aria-pressed',t==='dark');}
+  L.addEventListener('click',function(){theme('light')});
+  D.addEventListener('click',function(){theme('dark')});
+  P.addEventListener('click',function(){window.print()});
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')), panels=[].slice.call(document.querySelectorAll('.tabpanel'));
+  function show(id,push){
+    var hit=false;
+    tabs.forEach(function(b){var on=b.dataset.t===id;if(on)hit=true;});
+    if(!hit)id=tabs[0].dataset.t;
+    tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===id)});
+    panels.forEach(function(p){p.classList.toggle('on',p.id==='p-'+id)});
+    if(push){try{history.replaceState(null,'','#'+id)}catch(e){}}
+    window.scrollTo(0,0);
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.t,true)})});
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false)});
+  show(location.hash.slice(1),false);
+  function top0(){window.scrollTo(0,0)}
+  window.addEventListener('load',function(){top0();setTimeout(top0,60);setTimeout(top0,300)});
+})();
+</script>
+</body>
+</html>

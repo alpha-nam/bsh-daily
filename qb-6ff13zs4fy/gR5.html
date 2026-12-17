@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>R5 부사절 접속사의 여러 뜻 · 전체 해석</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+</style>
+<style>
+:root{
+  --bg:#F2F6FD; --bg-glow:#D9E6FF; --sheet:#FFFFFF; --sheet-2:#F8FAFF;
+  --fg:#131A2B; --muted:#5F6B85; --line:#E1E8F5;
+  --accent:#1F6BFF; --accent-soft:#E6EFFF; --accent-ink:#0B4FCC;
+  --amber:#F59E0B; --amber-soft:#FFF5DC;
+  --teal:#0EA5A4; --teal-soft:#DFF6F5;
+  --rose:#E5484D; --rose-soft:#FFE9EA;
+  --green:#12A150; --green-soft:#DFF7E8;
+  --violet:#7C5CFC; --violet-soft:#EEE9FF;
+  --code-bg:#E6EFFF; --code-fg:#0B4FCC;
+  --shadow:0 1px 2px rgba(20,60,160,.06),0 8px 24px rgba(20,60,160,.07);
+  --font-display:"Plus Jakarta Sans","Noto Sans KR",system-ui,sans-serif;
+  --font-body:"Noto Sans KR","Plus Jakarta Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B1222; --bg-glow:#14336E; --sheet:#131B33; --sheet-2:#19233F;
+  --fg:#EEF3FF; --muted:#9AA8C7; --line:#25325A;
+  --accent:#6FA2FF; --accent-soft:#182E5C; --accent-ink:#B8D0FF;
+  --amber:#FBBF24; --amber-soft:#3A2F14;
+  --teal:#2DD4BF; --teal-soft:#123A3A;
+  --rose:#FF7A80; --rose-soft:#3C1B22;
+  --green:#4ADE80; --green-soft:#16391F;
+  --violet:#A78BFA; --violet-soft:#2C2154;
+  --code-bg:#182E5C; --code-fg:#CFE0FF;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35);
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B1222; --bg-glow:#14336E; --sheet:#131B33; --sheet-2:#19233F;
+  --fg:#EEF3FF; --muted:#9AA8C7; --line:#25325A;
+  --accent:#6FA2FF; --accent-soft:#182E5C; --accent-ink:#B8D0FF;
+  --amber:#FBBF24; --amber-soft:#3A2F14;
+  --teal:#2DD4BF; --teal-soft:#123A3A;
+  --rose:#FF7A80; --rose-soft:#3C1B22;
+  --green:#4ADE80; --green-soft:#16391F;
+  --violet:#A78BFA; --violet-soft:#2C2154;
+  --code-bg:#182E5C; --code-fg:#CFE0FF;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35);
+  color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.7;
+  background-image:radial-gradient(900px 420px at 15% -10%,var(--bg-glow),transparent 70%),radial-gradient(700px 380px at 100% 0%,var(--accent-soft),transparent 70%);
+  background-repeat:no-repeat;
+  word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+.wrap{max-width:850px;margin-inline:auto;padding-inline:16px;padding-block:20px 32px;display:flex;flex-direction:column;gap:16px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+.bar b{color:var(--fg);font-weight:700}
+.toggle{display:inline-flex;background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow)}
+.toggle button{font:inherit;font-weight:700;font-size:12.5px;border:0;background:none;color:var(--muted);padding:6px 14px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.toggle button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+.head{display:flex;flex-direction:column;gap:12px;padding:28px 24px}
+.kicker{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--accent-ink);background:var(--accent-soft);padding:5px 12px;border-radius:999px}
+h1{font-family:var(--font-display);font-size:clamp(24px,5vw,32px);line-height:1.25;margin:0;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.intro{margin:0;color:var(--muted);max-width:62ch}
+
+.chip{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:14px}
+.ico{width:24px;height:24px;display:block}
+.c-accent{background:var(--accent-soft);color:var(--accent-ink)}
+.c-amber{background:var(--amber-soft);color:var(--amber)}
+.c-teal{background:var(--teal-soft);color:var(--teal)}
+.c-rose{background:var(--rose-soft);color:var(--rose)}
+.c-green{background:var(--green-soft);color:var(--green)}
+.c-violet{background:var(--violet-soft);color:var(--violet)}
+.chip.c-accent,.chip.c-amber,.chip.c-teal,.chip.c-rose,.chip.c-green,.chip.c-violet{background:transparent;border-radius:0}
+.label{font-family:var(--font-display);font-size:13px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--fg);display:inline-block;padding:0 2px 2px;margin-left:-2px;background-image:linear-gradient(var(--accent-soft),var(--accent-soft));background-repeat:no-repeat;background-size:100% 42%;background-position:0 92%}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.mini{display:flex;gap:14px;align-items:flex-start}
+.mini > div{min-width:0}
+.mini p{margin:4px 0 0;font-weight:700;font-size:15px;line-height:1.55}
+.mini.wide{width:100%}
+
+h2{font-family:var(--font-display);font-size:18px;margin:0 0 14px;font-weight:800;display:flex;gap:10px;align-items:center}
+code{font-family:var(--font-display);font-weight:700;font-size:.92em;background:var(--code-bg);color:var(--code-fg);padding:1px 7px;border-radius:6px}
+
+.sent{display:flex;flex-direction:column;gap:14px}
+.sent-top{display:flex;gap:14px;align-items:flex-start}
+.no{flex:none;min-width:28px;height:28px;padding:0 4px;border-radius:999px;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:12.5px;margin-top:2px;color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.15);box-shadow:0 2px 5px rgba(15,40,120,.28),inset 0 1px 1px rgba(255,255,255,.5),inset 0 -2px 3px rgba(0,0,0,.12)}
+.no.c-accent{background:linear-gradient(155deg,color-mix(in srgb,var(--accent) 65%,white) 0%,var(--accent) 55%,color-mix(in srgb,var(--accent) 78%,black) 100%)}
+.no.c-amber{background:linear-gradient(155deg,color-mix(in srgb,var(--amber) 65%,white) 0%,var(--amber) 55%,color-mix(in srgb,var(--amber) 78%,black) 100%)}
+.no.c-teal{background:linear-gradient(155deg,color-mix(in srgb,var(--teal) 65%,white) 0%,var(--teal) 55%,color-mix(in srgb,var(--teal) 78%,black) 100%)}
+.choice-mark{display:inline-block;font-weight:800;color:var(--accent-ink);margin-right:2px}
+.en{font-family:var(--font-display);font-weight:500;font-size:16px;line-height:1.6;margin:0;min-width:0}
+.tr{margin:0;padding:12px 14px;background:var(--sheet-2);border:1px solid var(--line);border-radius:12px;font-weight:500}
+.given-en{font-weight:700;font-style:italic;margin:0 0 10px;font-size:16px;color:var(--fg)}
+.fields{display:grid;gap:10px}
+.field{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.field .chip{width:28px;height:28px;border-radius:8px;font-size:12px}
+.field ul{margin:0;padding-left:1.1em}
+.field p{margin:0}
+.field .label{display:inline-block;margin-bottom:2px}
+.field > div{min-width:0}
+.card.given{border-color:var(--amber)}
+
+.flow{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.pill{font-family:var(--font-display);font-weight:800;font-size:12px;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.step p{margin:0;min-width:0}
+.flow-connector{display:flex;flex-direction:column;align-items:center;gap:2px;padding:2px 0}
+.flow-connector .arrow{color:var(--muted);font-size:14px;line-height:1}
+.flow-connector .lbl{font-size:11px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);padding:2px 10px;border-radius:999px}
+
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-block:12px}
+.vs > div{border-radius:16px;padding:16px}
+.vs .a{background:var(--amber-soft)} .vs .b{background:var(--teal-soft)}
+.vs .label{color:inherit;margin-bottom:6px;display:inline-block}
+.vs .a .label{color:var(--amber)} .vs .b .label{color:var(--teal)}
+.vs p{margin:0;font-weight:500}
+.closing{margin:0;font-weight:800;color:var(--accent-ink)}
+.sub{margin:0 0 4px;color:var(--muted)}
+
+.ans{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--sheet-2)}
+.opt.ok{background:var(--green-soft);border-color:transparent}
+.opt strong{display:block;font-weight:700}
+.opt span{color:var(--muted)}
+.opt.ok span{color:var(--fg)}
+
+.vocab{display:flex;flex-wrap:wrap;gap:10px}
+.word{padding:10px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line);min-width:0}
+.word b{font-family:var(--font-display);font-weight:800}
+.word i{font-style:normal;font-size:11px;color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:1px 6px;margin-left:6px;font-weight:700}
+.word div{color:var(--muted);font-size:13px}
+
+.sketch-title{font-weight:700;color:var(--fg);margin:0 0 10px;font-size:15px}
+.sketch-svg{display:flex;justify-content:center;margin:4px 0}
+.sketch-svg svg{width:100%;max-width:100%;height:auto;display:block}
+.sketch-caption{margin:10px 0 0;color:var(--muted);font-size:12.5px;text-align:center}
+
+.trace-list{display:grid;gap:10px}
+.trace-item{display:grid;gap:4px;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.trace-item .src{font-size:11px;color:var(--muted)}
+.trace-item p{margin:0}
+mark.a{background:var(--accent-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+mark.b{background:var(--amber-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+mark.c{background:var(--teal-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+mark.d{background:var(--rose-soft);color:var(--fg);padding:0 4px;border-radius:5px}
+
+.blank-marker{text-align:center;font-size:12.5px;font-weight:700;color:var(--muted);padding:4px 0}
+.blank-marker.target{color:var(--rose);border:2px dashed var(--rose);background:var(--rose-soft);border-radius:12px;padding:8px;margin:2px 0}
+
+.tip-list{display:grid;gap:10px}
+.tip-list .chip{width:28px;height:28px;border-radius:8px;font-size:12px}
+
+.vgroup{display:grid;gap:10px;margin-bottom:14px}
+.vgroup:last-child{margin-bottom:0}
+.vgroup-title{justify-self:start;width:fit-content;font-family:var(--font-display);font-size:13px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--fg);display:inline-block;padding:0 2px 2px;margin-left:-2px;background-image:linear-gradient(var(--accent-soft),var(--accent-soft));background-repeat:no-repeat;background-size:100% 42%;background-position:0 92%}
+.vitem{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:12px 14px;border-radius:14px;background:var(--sheet-2);border:1px solid var(--line)}
+.vitem p.stem{margin:0;font-weight:600;font-style:italic}
+.vitem p.note{margin:4px 0 0;color:var(--muted);font-size:12.5px}
+
+.bp-type{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.bp-pill{font-family:var(--font-display);font-weight:800;font-size:15px;padding:7px 16px;border-radius:999px;background:var(--accent);color:var(--sheet)}
+.bp-tip{margin:0;flex:1 1 260px;color:var(--muted);min-width:0}
+.bp-sigs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.bp-sig-title{font-size:12px;font-weight:800;color:var(--muted);margin-right:2px}
+.bp-sig{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--sheet-2);border:1px solid var(--line)}
+.bp-sig b{font-family:var(--font-display);margin-right:5px;color:var(--accent-ink)}
+.bp-bar{display:flex;gap:8px;margin-top:16px;align-items:stretch}
+.bp-seg{border-radius:16px;padding:12px 14px;border:1.5px solid;min-width:0}
+.bp-seg.seg0{background:var(--accent-soft);border-color:var(--accent)}
+.bp-seg.seg1{background:var(--amber-soft);border-color:var(--amber)}
+.bp-seg.seg2{background:var(--teal-soft);border-color:var(--teal)}
+.bp-seg-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.bp-seg-top b{font-family:var(--font-display);font-size:16px;font-weight:800}
+.bp-seg .rng{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.bp-role{font-weight:700;font-size:13px;margin-top:2px}
+.bp-nums{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.bp-seg p{margin:0;font-size:12.5px;color:var(--fg);line-height:1.5}
+.bp-no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-family:var(--font-display);font-weight:800;font-size:12.5px;background:var(--sheet);border:1.5px solid var(--line);color:var(--fg);font-style:normal;position:relative}
+.bp-no.key{background:var(--accent);border-color:var(--accent);color:var(--sheet)}
+.bp-no.warn{border-color:var(--rose);color:var(--fg);background:var(--rose-soft)}
+.bp-no.key.warn{background:var(--accent);color:var(--sheet);box-shadow:0 0 0 2.5px var(--rose)}
+.bp-nums .bp-no.key::after{content:"★";position:absolute;top:-9px;right:-7px;font-size:12px;color:var(--amber)}
+.bp-nums .bp-no.warn::before{content:"!";position:absolute;bottom:-7px;right:-6px;width:14px;height:14px;border-radius:50%;background:var(--rose);color:var(--sheet);font-size:10px;line-height:14px;text-align:center}
+.bp-legend{display:flex;gap:16px;margin-top:10px;font-size:12px;color:var(--muted)}
+.bp-legend span{display:inline-flex;gap:6px;align-items:center}
+.bp-legend .bp-no{width:20px;height:20px;font-size:11px}
+.stags{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-4px 0 0 42px}
+.stag{font-family:var(--font-display);font-weight:800;font-size:12px;padding:3px 11px;border-radius:999px}
+.stag.key{background:var(--accent);color:var(--sheet)}
+.stag.warn{background:var(--rose-soft);color:var(--fg);border:1.5px solid var(--rose)}
+.stag-note{font-size:12.5px;color:var(--muted)}
+.anstop{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 20px;border:2px solid var(--accent);background:var(--accent-soft)}
+.ans-badge{font-family:var(--font-display);font-weight:800;font-size:13px;letter-spacing:.06em;background:var(--accent);color:#fff;padding:4px 14px;border-radius:999px}
+.ans-mark{font-family:var(--font-display);font-weight:800;font-size:30px;line-height:1;color:var(--accent-ink)}
+.ans-text{margin:0;flex:1 1 220px;font-weight:700;font-size:16px;color:var(--fg)}
+.print-btn{font:inherit;font-weight:700;font-size:12.5px;border:1px solid var(--line);background:var(--sheet);color:var(--accent-ink);padding:6px 14px;border-radius:999px;cursor:pointer;box-shadow:var(--shadow)}
+.print-btn:hover{background:var(--accent-soft)}
+</style>
+<style>
+@media print{
+  :root{
+    --bg:#FFFFFF;--bg-glow:#FFFFFF;--sheet:#FFFFFF;--sheet-2:#F6F7FA;
+    --fg:#131A2B;--muted:#5F6B85;--line:#D9DEE8;
+    --accent:#1F6BFF;--accent-soft:#E6EFFF;--accent-ink:#0B4FCC;
+    --amber:#B45309;--amber-soft:#FFF5DC;
+    --teal:#0B7A79;--teal-soft:#DFF6F5;
+    --rose:#C3272C;--rose-soft:#FFE9EA;
+    --green:#0F7A3D;--green-soft:#DFF7E8;
+    --violet:#5B3FD6;--violet-soft:#EEE9FF;
+    --code-bg:#E6EFFF;--code-fg:#0B4FCC;
+    --shadow:none;color-scheme:light}
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;color-adjust:exact!important}
+  body{background:#fff!important;background-image:none!important}
+  .bar{display:none!important}
+  .wrap{max-width:100%;padding:0;gap:8px}
+  .card{box-shadow:none!important;padding:16px}
+  .card,.step,.field,.opt,.vitem,.trace-item,.word,.given-en,.blank-marker,.bp-seg,.bp-item{break-inside:avoid}
+  .card:has(.sent),.card.bp{break-inside:auto}
+  .sent-top{break-inside:avoid;break-after:avoid}
+  h1,h2{break-after:avoid}
+  .sketch-svg svg{max-height:92vh}
+}
+@page{size:A4;margin:8mm 8mm}
+</style>
+<style>
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:10px 16px;margin:0 -16px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.tabs:has(.tabbrk){position:static;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;margin:0;padding:6px 0}
+.tabs button{font:inherit;font-weight:800;font-size:14px;border:1px solid var(--line);background:var(--sheet);color:var(--muted);padding:9px 16px;border-radius:999px;cursor:pointer;box-shadow:var(--shadow);display:inline-flex;gap:6px;align-items:center}
+.tabs button small{font-weight:700;font-size:12px;opacity:.85}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabbrk{flex-basis:100%;height:0}
+.tabpanel{display:none;flex-direction:column;gap:16px}
+.tabpanel.on{display:flex}
+@media print{
+  .tabs,.bar{display:none!important}
+  .tabpanel{display:flex!important;break-before:page}
+  #p-q1,#p-q18,#p-ans{break-before:auto}
+}
+
+.sent + .sent{border-top:1px dashed var(--line);padding-top:18px;margin-top:18px}
+.sent + .go{margin-top:12px}
+.go + .sent{border-top:1px dashed var(--line);padding-top:18px;margin-top:18px}
+.card > .sent:first-of-type{margin-top:2px}
+.en u,.tr-ko u{text-decoration:none;background-image:linear-gradient(var(--fg),var(--fg));background-repeat:no-repeat;background-size:100% 1.5px;background-position:0 100%;padding-bottom:1px}
+.en b,.tr-ko b{font-weight:800;color:var(--accent)}
+mark{background:var(--amber-soft);color:inherit;border-radius:5px;padding:0 3px;box-shadow:inset 0 -2px 0 var(--amber)}
+.tr-ko{margin:0;font-weight:500;font-size:15px;line-height:1.7}
+.verbs{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center}
+.verbs .vl{font-family:var(--font-display);font-weight:800;font-size:12px;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:3px 10px}
+.verbs code{font-size:13px}
+.verbs .cnt{font-weight:800;font-size:13px;color:var(--accent-ink);margin-right:2px}
+.verbs .none{color:var(--muted);font-size:13px}
+.why p{font-size:14px}
+.why .en-w{font-family:var(--font-display);font-weight:700}
+.src{font-family:var(--font-display);font-weight:700;font-size:12px;color:var(--muted);background:var(--sheet-2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.ansp{font-family:var(--font-display);font-weight:800;font-size:13px;color:#fff;background:var(--accent);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.ansp s{opacity:.75;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-6px 0 0 42px}
+.go{display:flex;justify-content:space-between;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:14px;color:var(--accent-ink);background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:11px 16px;box-shadow:var(--shadow)}
+.go::after{content:"›";font-size:18px;line-height:1}
+.go:hover{background:var(--accent-soft)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--muted);margin:2px 0 0}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend .k-u{font-family:var(--font-display);font-weight:700;color:var(--fg);background-image:linear-gradient(var(--fg),var(--fg));background-repeat:no-repeat;background-size:100% 1.5px;background-position:0 100%}
+.legend .k-b{font-family:var(--font-display);font-weight:800;color:var(--accent)}
+.rate{font-family:var(--font-display);font-weight:800;font-size:14px;color:var(--rose);background:var(--rose-soft);border-radius:999px;padding:4px 12px}
+.note-card{font-size:12.5px;color:var(--muted);text-align:center;margin:4px 0 0;line-height:1.6}
+.no.c-ex{background:linear-gradient(155deg,#8A96B3 0%,#5F6B85 60%,#47526B 100%)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="bar">
+    <div class="toggle" role="group" aria-label="테마">
+      <button type="button" id="t-light" aria-pressed="true">Light</button>
+      <button type="button" id="t-dark" aria-pressed="false">Dark</button>
+    </div>
+    <button type="button" id="t-print" class="print-btn">인쇄 / PDF</button>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="쪽 고르기"><button type="button" role="tab" data-t="p145" aria-selected="false">253쪽<small>개념</small></button><button type="button" role="tab" data-t="p146" aria-selected="false">254쪽<small>끊어 읽기·확인</small></button></nav>
+<div class="tabpanel" id="p-p145" role="tabpanel">
+<section class="card head">
+  <span class="kicker">R5 부사절 접속사의 여러 뜻</span>
+  <h1>253쪽 · R5 부사절 접속사의 여러 뜻</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.05051C16.6353 7.40223 17.5207 7 18.5 7H26.5C27.2428 7 27.8892 7.40449 28.234 8.00326C28.3036 8.12402 28.3296 8.26363 28.3296 8.40297V10.6972L29 25.5C29 26.8807 27.8807 28 26.5 28H5.5C4.11929 28 3 26.8807 3 25.5L3.67038 10.6972V8.40298C3.67038 8.26363 3.69643 8.12402 3.76597 8.00327C4.11082 7.40451 4.75724 7 5.5 7H13.5C14.4793 7 15.3647 7.40223 16 8.05051Z" fill="#B4ACBC"/>
+<path d="M17.7324 30H28.4989C29.3295 30 30 29.3221 30 28.4948V27.4414C30 26.614 29.3295 25 28.4989 25H3.50107C2.67048 25 2 26.614 2 27.4414V28.5047C2 29.3321 2.67048 30 3.50107 30H14.2676C14.6134 30.5978 15.2597 31 16 31C16.7403 31 17.3866 30.5978 17.7324 30Z" fill="#0074BA"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.50107 10H14V11H18V10H28.4989C29.3295 10 30 10.6679 30 11.4953V27.4948C30 28.3221 29.3295 29 28.4989 29H17.7324C17.3866 29.5978 16.7403 30 16 30C15.2597 30 14.6134 29.5978 14.2676 29H3.50107C2.67048 29 2 28.3321 2 27.5047V11.4953C2 10.6679 2.67048 10 3.50107 10ZM17.5 27.5C17.5 28.3284 16.8284 29 16 29C15.1716 29 14.5 28.3284 14.5 27.5C14.5 26.6716 15.1716 26 16 26C16.8284 26 17.5 26.6716 17.5 27.5Z" fill="#00A6ED"/>
+<path d="M13 8H5.80278C5.30125 8 4.8329 8.25065 4.5547 8.66795L3 11V25.5C3 26.3284 3.67157 27 4.5 27H27.5C28.3284 27 29 26.3284 29 25.5V11L27.4453 8.66795C27.1671 8.25065 26.6988 8 26.1972 8H19V11H13V8Z" fill="#B4ACBC"/>
+<path d="M5.5 8H13.5C14.8807 8 16 9.11929 16 10.5V27L15.5528 26.1056C15.214 25.428 14.5215 25 13.7639 25H5.5C4.94772 25 4.5 24.5523 4.5 24V9C4.5 8.44772 4.94772 8 5.5 8Z" fill="#F3EEF8"/>
+<path d="M18.5 8H26.5C27.0523 8 27.5 8.44772 27.5 9V24C27.5 24.5523 27.0523 25 26.5 25H18.2361C17.516 25 16.8546 25.3867 16.5 26.007V8.99976C16.9561 8.39267 17.6822 8 18.5 8Z" fill="#F3EEF8"/>
+</svg>
+</span>문장 6개</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">Once an event is noticed, an onlooker must decide if it is truly an emergency.</p></div>
+  <div class="meta"><span class="src">2022.06 41번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">어떤 사건이 알아차려지면, 구경꾼은 그것이 정말로 응급 상황인지 판단해야 한다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2022.06-41">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">2</span><p class="en">He felt Sean’s heartbeat, something he hadn’t felt since Sean was a baby.</p></div>
+  <div class="meta"><span class="src">2024.11 43번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그는 Sean이 아기였을 때 이후로 느껴 본 적이 없던 Sean의 심장박동을 느꼈다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2024.11-43">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">3</span><p class="en">While early clocks marked only the hour or quarter-hour, by 1700 most clocks had acquired minute hands, and by 1800 second hands were standard.</p></div>
+  <div class="meta"><span class="src">2022.04 33번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">초기의 시계는 시(時)나 15분 단위만 표시했지만, 1700년경에는 대부분의 시계에 분침이 생겼고, 1800년에는 초침이 표준이 되었다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2022.04-33">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">4</span><p class="en">As computer code grows more elaborate, software bugs flourish and security suffers, with increasing consequences for society at large.</p></div>
+  <div class="meta"><span class="src">2023.06 36번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">컴퓨터 코드가 더 정교해짐에 따라, 소프트웨어 버그는 번성하고 보안은 훼손되며, 사회 전반에 미치는 결과도 점점 커진다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2023.06-36">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">5</span><p class="en">Since cinema was an entirely fantasmatic art, these innovations were completely unnecessary.</p></div>
+  <div class="meta"><span class="src">2021.11 39번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">영화는 전적으로 환상적인 예술이었으므로, 이러한 혁신들은 전혀 필요하지 않았다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2021.11-39">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">6</span><p class="en">Plant and animal species are so diverse that the old saying "beauty is in the eye of the beholder" could be the perfect slogan for nature's bounty.</p></div>
+  <div class="meta"><span class="src">2018.03 21번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">식물과 동물 종은 매우 다양해서, ‘아름다움은 보는 사람의 눈에 달려 있다’라는 옛말이 자연의 풍요로움을 나타내는 완벽한 구호가 될 수 있다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2018.03-21">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+<div class="tabpanel" id="p-p146" role="tabpanel">
+<section class="card head">
+  <span class="kicker">R5 부사절 접속사의 여러 뜻</span>
+  <h1>254쪽 · 시험 문장 끊어 읽기</h1>
+  <p class="intro">이 쪽에 나온 시험·듣기 문장의 원문과 해석입니다.</p>
+</section><section class="card"><h2><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 8.05051C16.6353 7.40223 17.5207 7 18.5 7H26.5C27.2428 7 27.8892 7.40449 28.234 8.00326C28.3036 8.12402 28.3296 8.26363 28.3296 8.40297V10.6972L29 25.5C29 26.8807 27.8807 28 26.5 28H5.5C4.11929 28 3 26.8807 3 25.5L3.67038 10.6972V8.40298C3.67038 8.26363 3.69643 8.12402 3.76597 8.00327C4.11082 7.40451 4.75724 7 5.5 7H13.5C14.4793 7 15.3647 7.40223 16 8.05051Z" fill="#B4ACBC"/>
+<path d="M17.7324 30H28.4989C29.3295 30 30 29.3221 30 28.4948V27.4414C30 26.614 29.3295 25 28.4989 25H3.50107C2.67048 25 2 26.614 2 27.4414V28.5047C2 29.3321 2.67048 30 3.50107 30H14.2676C14.6134 30.5978 15.2597 31 16 31C16.7403 31 17.3866 30.5978 17.7324 30Z" fill="#0074BA"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.50107 10H14V11H18V10H28.4989C29.3295 10 30 10.6679 30 11.4953V27.4948C30 28.3221 29.3295 29 28.4989 29H17.7324C17.3866 29.5978 16.7403 30 16 30C15.2597 30 14.6134 29.5978 14.2676 29H3.50107C2.67048 29 2 28.3321 2 27.5047V11.4953C2 10.6679 2.67048 10 3.50107 10ZM17.5 27.5C17.5 28.3284 16.8284 29 16 29C15.1716 29 14.5 28.3284 14.5 27.5C14.5 26.6716 15.1716 26 16 26C16.8284 26 17.5 26.6716 17.5 27.5Z" fill="#00A6ED"/>
+<path d="M13 8H5.80278C5.30125 8 4.8329 8.25065 4.5547 8.66795L3 11V25.5C3 26.3284 3.67157 27 4.5 27H27.5C28.3284 27 29 26.3284 29 25.5V11L27.4453 8.66795C27.1671 8.25065 26.6988 8 26.1972 8H19V11H13V8Z" fill="#B4ACBC"/>
+<path d="M5.5 8H13.5C14.8807 8 16 9.11929 16 10.5V27L15.5528 26.1056C15.214 25.428 14.5215 25 13.7639 25H5.5C4.94772 25 4.5 24.5523 4.5 24V9C4.5 8.44772 4.94772 8 5.5 8Z" fill="#F3EEF8"/>
+<path d="M18.5 8H26.5C27.0523 8 27.5 8.44772 27.5 9V24C27.5 24.5523 27.0523 25 26.5 25H18.2361C17.516 25 16.8546 25.3867 16.5 26.007V8.99976C16.9561 8.39267 17.6822 8 18.5 8Z" fill="#F3EEF8"/>
+</svg>
+</span>문장 4개</h2><div class="sent">
+  <div class="sent-top"><span class="no c-accent">1</span><p class="en">While this definition is widely used in research, an important aspect of creativity is often ignored: Generating creative ideas rarely is the final goal.</p></div>
+  <div class="meta"><span class="src">2024.06 32번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">이 정의는 연구에서 널리 사용되지만, 창의성의 중요한 측면이 자주 무시된다. 창의적인 아이디어를 만들어 내는 것이 최종 목표인 경우는 드물다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2024.06-32">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-amber">2</span><p class="en">But as size increases, gravity-induced stress becomes greater while internal strength remains the same.</p></div>
+  <div class="meta"><span class="src">2018.10 36번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그러나 크기가 커지면 중력에 의한 응력은 더 커지는 반면, 내부 강도는 그대로이다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2018.10-36">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-teal">3</span><p class="en">But the desire for written records has always accompanied economic activity, since transactions are meaningless unless you can clearly keep track of who owns what.</p></div>
+  <div class="meta"><span class="src">2019.11 22번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">그러나 기록을 남기려는 욕구는 언제나 경제 활동에 수반되어 왔는데, 누가 무엇을 소유하는지 분명히 파악할 수 없다면 거래는 의미가 없기 때문이다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2019.11-22">지문 전체 해설</a><div class="sent">
+  <div class="sent-top"><span class="no c-accent">4</span><p class="en">Humans are so averse to feeling that they’re being cheated that they often respond in ways that seemingly make little sense.</p></div>
+  <div class="meta"><span class="src">2018.06 28번</span></div>
+  <div class="fields"><div class="field "><span class="chip c-accent"><svg class="ico" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 16C2 8.28 8.28 2 16 2C23.72 2 30 8.28 30 16C30 23.72 23.72 30 16 30C8.28 30 2 23.72 2 16ZM4.04121 15H8.03076C8.13807 13.2596 8.52434 11.5753 9.1599 10H5.60892C4.74358 11.4936 4.191 13.1903 4.04121 15ZM10.0353 15H15V10H11.3456C10.6097 11.5521 10.1595 13.2429 10.0353 15ZM15 17H10.0353C10.1595 18.7571 10.6097 20.4479 11.3456 22H15V17ZM15 24H12.506C13.2065 25.0055 14.0427 25.9242 15 26.73V24ZM19.0053 27.6195C21.3304 27.0184 23.3836 25.7366 24.9392 24H21.8647C21.0976 25.3284 20.1372 26.548 19.0053 27.6195ZM22.8399 22H26.39V22.0019C27.256 20.5078 27.8089 18.8105 27.9588 17H23.9692C23.8619 18.7406 23.4756 20.4251 22.8399 22ZM21.9647 17H17V22H20.6544C21.3903 20.4479 21.8405 18.7571 21.9647 17ZM23.9692 15H27.9588C27.8089 13.1895 27.256 11.4922 26.39 9.99813V10H22.8401C23.4757 11.5753 23.8619 13.2596 23.9692 15ZM20.6544 10H17V15H21.9647C21.8405 13.2429 21.3903 11.5521 20.6544 10ZM21.8655 8H24.9392C23.3853 6.26532 21.3348 4.98441 19.0129 4.38249C20.1418 5.45442 21.0999 6.67328 21.8655 8ZM17 5.27004V8H19.494C18.7934 6.99455 17.9573 6.07585 17 5.27004ZM15 5.27001C14.0427 6.07583 13.2065 6.99454 12.506 8H15V5.27001ZM17 24V26.73C17.9573 25.9242 18.7935 25.0055 19.494 24H17ZM5.60892 22H9.16297C8.52579 20.4243 8.1385 18.7398 8.03086 17H4.04121C4.191 18.8097 4.74358 20.5064 5.60892 22ZM13.0014 27.6212C11.8688 26.5485 10.9075 25.3282 10.1396 24H7.0608C8.61787 25.7382 10.6736 27.0208 13.0014 27.6212ZM10.1345 8C10.9 6.67329 11.8581 5.45443 12.987 4.3825C10.6651 4.98443 8.61466 6.26533 7.0608 8H10.1345Z" fill="#83CBFF"/>
+</svg>
+</span><div><span class="label">해석</span><p class="tr-ko">인간은 속고 있다고 느끼는 것을 너무 싫어해서 겉보기에 거의 이치에 맞지 않는 방식으로 자주 반응한다.</p></div></div></div>
+</div><a class="go" href="viewer.html?q=2018.06-28">지문 전체 해설</a></section>
+<p class="note-card">해석은 문제은행 해설 카드의 해석 그대로입니다.</p>
+</div>
+</main>
+<script>
+(function(){
+  var root=document.documentElement, L=document.getElementById('t-light'), D=document.getElementById('t-dark'), P=document.getElementById('t-print');
+  function theme(t){root.setAttribute('data-theme',t);L.setAttribute('aria-pressed',t==='light');D.setAttribute('aria-pressed',t==='dark');}
+  L.addEventListener('click',function(){theme('light')});
+  D.addEventListener('click',function(){theme('dark')});
+  P.addEventListener('click',function(){window.print()});
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')), panels=[].slice.call(document.querySelectorAll('.tabpanel'));
+  function show(id,push){
+    var hit=false;
+    tabs.forEach(function(b){var on=b.dataset.t===id;if(on)hit=true;});
+    if(!hit)id=tabs[0].dataset.t;
+    tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===id)});
+    panels.forEach(function(p){p.classList.toggle('on',p.id==='p-'+id)});
+    if(push){try{history.replaceState(null,'','#'+id)}catch(e){}}
+    window.scrollTo(0,0);
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.t,true)})});
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),false)});
+  show(location.hash.slice(1),false);
+  function top0(){window.scrollTo(0,0)}
+  window.addEventListener('load',function(){top0();setTimeout(top0,60);setTimeout(top0,300)});
+})();
+</script>
+</body>
+</html>
